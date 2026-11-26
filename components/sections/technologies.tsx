@@ -22,21 +22,13 @@ const MARQUEE_ROW_1 = [
   // { name: "Tableau", icon: SiTableau, category: "Visual Analytics" },
   // { name: "Python", icon: SiPython, category: "Data Science & Automation" },
   { name: "SQL (Postgres/T-SQL)", icon: SiPostgresql, category: "Data Querying" },
-  // { name: "Snowflake", icon: SiSnowflake, category: "Cloud Data Warehouse" },
-  // { name: "dbt", icon: SiDbt, category: "Analytics Engineering" },
-  // { name: "AWS Cloud", icon: SiAmazonwebservices, category: "Cloud Ecosystem" },
-  { name: "Google BigQuery", icon: SiGooglecloud, category: "Big Data Processing" },
 ];
 
 const MARQUEE_ROW_2 = [
   { name: "Jira Software", icon: SiJira, category: "Agile Project Tracking" },
-  { name: "Confluence", icon: SiConfluence, category: "Requirements & Specs" },
-  // { name: "Docker", icon: SiDocker, category: "Containerization" },
-  // { name: "Git & Versioning", icon: SiGit, category: "Code Collaboration" },
-  { name: "Advanced Excel / DAX", icon: Layers, category: "Financial Modeling" },
-  { name: "Process Modeling", icon: Workflow, category: "BPMN 2.0 & Flowcharts" },
-  // { name: "Database Schema Design", icon: Database, category: "Relational Modeling" },
-  { name: "Statistical Inference", icon: BarChart3, category: "Hypothesis Testing" },
+  // { name: "Confluence", icon: SiConfluence, category: "Requirements & Specs" },
+  { name: "Excel", icon: Layers, category: "Financial Modeling" },
+  { name: "Draw.IO", icon: Workflow, category: "BPMN 2.0 & Flowcharts" },
 ];
 
 const DOMAINS = [

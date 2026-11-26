@@ -45,66 +45,28 @@ const PROJECTS: Project[] = [
     techStack: ["Power BI", "PowerQuery", "Excel"],
     github:"https://github.com/rizwanshaji/Olist-Analysis"
   },
-  // {
-  //   id: "fintech-erp",
-  //   title: "Enterprise Core Banking Migration & Revenue Reconciliation",
-  //   category: "Financial Systems",
-  //   client: "Tier-1 FinTech Platform",
-  //   impactMetrics: {
-  //     primary: "15x",
-  //     primaryLabel: "Reporting Velocity",
-  //     secondary: "99.99%",
-  //     secondaryLabel: "Audit Reconciliation Rate",
-  //   },
-  //   summary:
-  //     "Led technical requirement mapping and stakeholder consensus for migration of core transaction ledgers processing over 2.4 million daily events.",
-  //   deliverables: [
-  //     "BRD & Comprehensive Functional Specification",
-  //     "Automated transaction exception matching engine",
-  //     "SOX compliance verification protocols",
-  //   ],
-  //   techStack: ["Tableau", "PostgreSQL", "AWS Redshift", "Jira", "Confluence"],
-  // },
-  // {
-  //   id: "saas-churn",
-  //   title: "Predictive Churn Mitigation & Contract Renewal Intelligence",
-  //   category: "Predictive Modeling",
-  //   client: "Global Enterprise SaaS Provider",
-  //   impactMetrics: {
-  //     primary: "-28%",
-  //     primaryLabel: "Annual Churn Rate",
-  //     secondary: "+$4.2M",
-  //     secondaryLabel: "Retained ARR",
-  //   },
-  //   summary:
-  //     "Formulated multivariate customer health scoring combining telemetry signals, support ticket sentiment, and contract utilization curves.",
-  //   deliverables: [
-  //     "Customer health quadrant visualization",
-  //     "Automated early warning trigger system",
-  //     "Executive account renewal playbook",
-  //   ],
-  //   techStack: ["Python", "Scikit-Learn", "Tableau", "SQL", "Excel VBA"],
-  // },
-  // {
-  //   id: "healthcare-ops",
-  //   title: "Clinical Workflow Optimization & Resource Allocation Framework",
-  //   category: "Process Engineering",
-  //   client: "Metropolitan Healthcare Consortium",
-  //   impactMetrics: {
-  //     primary: "-42 min",
-  //     primaryLabel: "Patient Intake Cycle",
-  //     secondary: "+22%",
-  //     secondaryLabel: "Bed Capacity Utilization",
-  //   },
-  //   summary:
-  //     "Redesigned multi-facility clinical intake throughput using Lean Six Sigma methodologies, eliminating administrative bottlenecks across acute care centers.",
-  //   deliverables: [
-  //     "End-to-end value stream mapping",
-  //     "Dynamic nurse staffing projection model",
-  //     "Emergency room live throughput dashboard",
-  //   ],
-  //   techStack: ["Power BI", "Visio Process Maps", "SQL", "Agile Kanban"],
-  // },
+{
+  id: "nexora-itsm",
+  title: "IT Incident Management Analysis & Reporting Solution Design",
+  category: "IT Service Management",
+  client: "Nexora Group (Simulated Case Study)",
+  impactMetrics: {
+    primary: "5,000",
+    primaryLabel: "Incident Records Analysed",
+    secondary: "24.48%",
+    secondaryLabel: "Baseline SLA Breach Rate",
+  },
+  summary:
+    "Nexora Group lacked clear visibility of unresolved incidents, ownership and SLA performance in its IT incident management. Analysis of 5,000 synthetic records found 274 unresolved incidents, 54 missing assignment groups and a 24.48% SLA breach rate among resolved incidents, showing where problems cluster but not why. I recommended Option B, combining process controls, data-quality improvements and a Power BI dashboard (73/100), subject to stakeholder validation and feasibility checks.",
+  deliverables: [
+    "BRD, FRD & Requirements Traceability Matrix",
+    "AS-IS / TO-BE process models and dashboard wireframe",
+    "Power BI prototype with KPI cards, SLA charts and incident detail view",
+    "Weighted solution options evaluation, UAT plan and test scenarios",
+  ],
+  techStack: ["Power BI", "Microsoft Excel", "Draw.io", "PivotTables"],
+  github: "",
+},
 ];
 
 export function ProjectsSection() {
@@ -140,7 +102,7 @@ export function ProjectsSection() {
             <span className="font-grotesk text-sm text-[#BFA7A7] mr-2">
               0{currentIndex + 1} / 0{PROJECTS.length}
             </span>
-            {/* <button
+            <button
               onClick={handlePrev}
               aria-label="Previous project"
               className="grid size-11 place-items-center rounded-full border border-white/15 bg-white/5 text-[#F5EDED] transition hover:border-white/30 hover:bg-white/10 hover:text-[#E5484D] focus-visible:outline-none focus-visible:ring-[2px] focus-visible:ring-[#E5484D]"
@@ -153,7 +115,7 @@ export function ProjectsSection() {
               className="grid size-11 place-items-center rounded-full border border-white/15 bg-white/5 text-[#F5EDED] transition hover:border-white/30 hover:bg-white/10 hover:text-[#E5484D] focus-visible:outline-none focus-visible:ring-[2px] focus-visible:ring-[#E5484D]"
             >
               <ChevronRight className="size-5" />
-            </button> */}
+            </button>
           </div>
         </div>
 
