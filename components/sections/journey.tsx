@@ -38,7 +38,7 @@ const RIZWAN_BOTTOM_JOURNEY: JourneyItem[] = [
     id: "2021-august",
     year: "2021",
     month: "August",
-    title: "Manager",
+    title: "Administrative Assistant",
     tag: "Bio Tech Fuels",
     content: "Managed business operations, invoicing, and finances.",
     image: "/images/manager.png",

@@ -14,13 +14,15 @@ import {
   SiGit,
   SiGooglecloud,
 } from "react-icons/si";
-import { BarChart3, Database, Workflow, Layers, CheckCircle2 } from "lucide-react";
+import { BarChart3, Database, Workflow, Layers, CheckCircle2, MidiPortIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { BsClaude } from "react-icons/bs";
 
 const MARQUEE_ROW_1 = [
   { name: "Power BI", icon: BarChart3, category: "Business Intelligence" },
   // { name: "Tableau", icon: SiTableau, category: "Visual Analytics" },
-  // { name: "Python", icon: SiPython, category: "Data Science & Automation" },
+  { name: "Claude", icon: BsClaude, category: "AI Assistant" },
+  { name: "Midjourney ", icon: MidiPortIcon, category: "AI Art Generator" },
   { name: "SQL (Postgres/T-SQL)", icon: SiPostgresql, category: "Data Querying" },
 ];
 
