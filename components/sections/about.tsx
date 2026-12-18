@@ -136,7 +136,7 @@ export function About() {
             <div className="group relative w-full aspect-[3/4] max-h-[480px]">
               {/* Inner Portrait Image */}
               <Image
-                src="/images/riz-abt.png"
+                src="/images/riz-abt.webp"
                 alt={`Portrait of ${siteConfig.name}`}
                 fill
                 priority={false}

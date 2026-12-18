@@ -41,7 +41,7 @@ const RIZWAN_BOTTOM_JOURNEY: JourneyItem[] = [
     title: "Administrative Assistant",
     tag: "Bio Tech Fuels",
     content: "Managed business operations, invoicing, and finances.",
-    image: "/images/manager.png",
+    image: "/images/manager.webp",
   },
   {
     id: "2025-june",
@@ -74,7 +74,7 @@ export function JourneySection() {
         mutedTextColor="#dac1c1"
         activeColor="#E5484D"
         backgroundColor="transparent"
-        imageUrl="/images/hero-img2.png"
+        imageUrl="/images/hero-img2.webp"
         imageAlt="Rizwan Shaji Professional Advisory"
         topData={RIZWAN_TOP_JOURNEY}
         bottomData={RIZWAN_BOTTOM_JOURNEY}

@@ -1,165 +1,188 @@
 {
-  "slug": "nexora-itsm",
+  "slug": "nexora-incident-management",
   "intro": {
-    "title": "Nexora IT Incident Management Analysis & Reporting Solution",
-    "description": "Analysed 5,000 synthetic IT incident records to investigate unresolved work, ownership gaps and SLA performance, then designed requirements, process models and a Power BI dashboard prototype for a simulated organisation.",
-    "tools": ["Power BI", "Microsoft Excel", "Draw.io"],
+    "title": "IT Incident Management Analysis & Solution Design",
+    "description": "A simulated Business Analyst project for Nexora Group using 5,000 synthetic IT incident records. I analysed unresolved incidents, assignment data quality and SLA performance, identified process and reporting gaps, defined requirements, evaluated solution options and recommended an improvement approach supported by a Power BI prototype.",
+    "tools": [
+      "Excel",
+      "Power BI",
+      "Power Query",
+      "Draw.io"
+    ],
     "image": {
-      "src": "/projects/nexora-itsm/cover.png",
-      "alt": "Nexora IT incident management Power BI dashboard"
+      "src": "/projects/nexora-incident-management/cover.webp",
+      "alt": "Nexora IT incident management project"
     },
-    "imagePosition": "right center",
-    "backHref": "/#projects",
-    "github": ""
+    "imagePosition": "center",
+    "backHref": "/projects"
   },
   "assessment": {
     "description": [
-      "The project investigated whether Nexora Group's incident-management information and processes provide enough visibility of unresolved incidents, incident ownership, resolution performance and SLA performance. Nexora is a fictional medium-sized UK organisation created for this simulated case study, and all data is synthetic.",
-      "The objective was to analyse 5,000 incident records covering 2025, including 274 unresolved incidents and 54 records with a missing Assignment Group, to identify patterns for further investigation. Scope boundaries, success measures and the business analysis approach were defined before any analysis took place.",
-      "Outcome: a defined business problem, objectives, scope, provisional success measures and a documented set of risks and assumptions."
+      "Nexora Group is a fictional organisation used for this simulated case study. The business scenario focused on improving visibility of IT incidents, particularly incidents that remained unresolved or lacked clear assignment information.",
+      "I analysed 5,000 synthetic incident records to understand the incident position, examine SLA performance and identify data-quality issues affecting incident monitoring and reporting.",
+      "The analysis found 274 unresolved incidents, 54 records without an assignment group and 1,157 SLA breaches among 4,726 resolved incidents. The SLA calculation used illustrative project targets, not verified company policy.",
+      "The objective was to recommend a practical improvement approach combining clearer incident-handling controls, better data quality and more useful performance reporting."
     ],
     "image": {
-      "src": "/projects/olist-ecommerce/assesment.png",
-      "alt": "Business problem and project scope for the Nexora analysis"
+      "src": "/projects/olist-ecommerce/assesment.webp",
+      "alt": "Incident data analysis and business assessment"
     }
   },
   "stakeholders": {
-    "tag": "Stakeholders",
-    "panelTitle": "who we aligned with",
-    "panelTagline": "Stakeholders were proposed as roles for a simulated scenario. No real interviews or workshops were conducted, and all power-interest classifications are provisional.",
+    "tag": "Stakeholder Analysis",
+    "panelTitle": "Understanding Stakeholder Needs",
+    "panelTagline": "I identified the stakeholder groups likely to be affected by incident-management improvements and documented their needs, interests and proposed engagement methods. This was a simulated analysis; no real stakeholder interviews or workshops were conducted.",
     "image": {
-      "src": "/projects/olist-ecommerce/stakeholders.jpg",
-      "alt": "Power-interest matrix of Nexora stakeholders"
+      "src": "/projects/olist-ecommerce/stakeholders.webp",
+      "alt": "Stakeholder analysis for the incident management project"
     },
     "points": [
-      { "icon": "Compass", "text": "IT Support Manager: oversees incident management and needs a clear view of backlog, SLA position and incidents needing attention." },
-      { "icon": "Users", "text": "IT Support Team: records, assigns and resolves incidents, and needs clear ownership and assignment guidance." },
-      { "icon": "Route", "text": "Employees / End Users: report incidents and need straightforward reporting and understandable progress updates." },
-      { "icon": "ShieldCheck", "text": "IT Department Manager: needs reliable operational information to assess performance, capacity and constraints." },
-      { "icon": "ClipboardList", "text": "Senior Management: needs evidence of business value, risks, costs and success measures to support decisions." },
-      { "icon": "BarChart3", "text": "Requirements and outputs: stakeholder analysis, engagement and communication plans, BRD, FRD, user stories, acceptance criteria and MoSCoW prioritisation." }
+      {
+        "icon": "users",
+        "text": "IT Support Manager — needs visibility of unresolved incidents, ownership and SLA performance to support operational monitoring and prioritisation."
+      },
+      {
+        "icon": "headset",
+        "text": "IT Support Team — needs consistent incident information, clear assignment responsibilities and a straightforward process for progressing incidents."
+      },
+      {
+        "icon": "user",
+        "text": "Employees / End Users — need timely incident updates, clear communication and a reliable way to report issues and check their status."
+      },
+      {
+        "icon": "briefcase",
+        "text": "IT Department Manager — needs reliable performance information to identify service issues, review performance and support improvement decisions."
+      },
+      {
+        "icon": "building",
+        "text": "Senior Management — needs concise reporting on incident performance, service risks and improvement priorities to support business decisions."
+      }
     ]
   },
   "comparison": {
-    "heading": "Data Analysis & Solution Design",
-    "tagline": "From validating the incident data and identifying process and evidence gaps to translating findings into requirements, process designs and a dashboard.",
+    "heading": "From Incident Data to a Proposed Improvement",
+    "tagline": "The analysis highlighted gaps in incident visibility and data completeness. I used these findings to model a clearer future process and define requirements for improved incident handling and reporting.",
     "old": {
       "image": {
-        "src": "/projects/nexora-itsm/analysis.png",
+        "src": "/projects/nexora-incident-management/analysis1.webp",
         "alt": "Incident data analysis and gap assessment in Excel"
       },
-      "heading": "Data Analysis & Gap Analysis",
+      "heading": "Current-State Analysis",
       "points": [
-        "5,000 synthetic incident records validated for completeness, uniqueness, valid durations and date sequencing.",
-        "Assignment Group missing in 54 records (1.08%): 49 resolved and 5 unresolved, retained and flagged rather than filled.",
-        "Status reconciled: 4,726 Resolved, 147 In Progress, 86 Open and 41 Pending User.",
-        "SLA analysed on a resolved-only basis: 1,157 breaches among 4,726 resolved incidents (24.48%), with unresolved incidents classed as Not Resolved.",
-        "Breach rates compared by priority, category and assignment group, plus reassignment patterns (48.22% reassigned at least once).",
-        "Provisional AS-IS process, root-cause hypotheses and gaps documented; incident age, status history and reassignment reasons were unavailable."
+        "Reviewed incident records to understand current statuses and identify unresolved incidents.",
+        "Examined assignment-group completeness and SLA performance using the project’s illustrative SLA targets.",
+        "Mapped a provisional AS-IS incident process and identified areas requiring further investigation.",
+        "Documented data limitations and avoided treating patterns in the dataset as confirmed root causes."
       ]
     },
     "new": {
       "image": {
-        "src": "/projects/nexora-itsm/grid1.jpeg",
+        "src": "/projects/nexora-incident-management/grid1.webp",
         "alt": "Power BI incident management dashboard prototype built during solution design"
       },
-      "heading": "Requirements Analysis & Solution Design",
+      "heading": "Proposed Future-State Design",
       "points": [
-        "Findings converted into 9 business requirements, 13 functional requirements and 12 non-functional requirements.",
-        "MoSCoW prioritisation, 11 user stories with Given-When-Then criteria and 9 use cases defined.",
-        "Business rules set: breach rate uses a resolved-only denominator, unresolved incidents are Not Resolved, and missing groups stay visible.",
-        "Provisional AS-IS and proposed TO-BE process models created, with a dashboard wireframe specification.",
-        "Single-page Power BI prototype built with filters, KPI cards, six charts and an incident detail table.",
-        "Outcome: requirements traceability matrix, prototype validation checks and a prototype built on synthetic data."
+        "Proposed more consistent incident information and assignment controls.",
+        "Defined requirements for monitoring unresolved incidents and SLA performance.",
+        "Designed a proposed TO-BE process to support clearer incident ownership and progress tracking.",
+        "Created a Power BI prototype concept to bring key incident measures and incident-level details into one view."
       ]
     },
-    "labels": ["Data Analysis", "Solution Design"],
-    "sliderLabel": "Compare the data analysis and gap assessment with the solution design",
+    "labels": [
+      "Current State",
+      "Proposed Future State"
+    ],
+    "sliderLabel": "Compare the current-state analysis with the proposed improvement design",
     "aspectRatio": "16 / 9",
     "defaultPosition": 50
   },
   "evaluation": {
     "image": {
-      "src": "/projects/nexora-itsm/Floating Laptop.png",
+      "src": "/projects/nexora-incident-management/Floating Laptop.webp",
       "alt": "Solution evaluation and business recommendations"
     },
-    "imageStyle": "free",
+    "imageStyle": "contain",
     "points": [
       {
-        "icon": "BarChart3",
-        "title": "Unresolved Workload",
-        "text": "274 of 5,000 incidents (5.48%) were unresolved: 147 In Progress, 86 Open and 41 Pending User. Service Desk held the most (95)."
+        "icon": "alert-circle",
+        "title": "274 Unresolved Incidents",
+        "text": "The dataset contained 86 Open, 147 In Progress and 41 Pending User incidents. These records formed the main focus for improving unresolved-incident monitoring."
       },
       {
-        "icon": "AlertTriangle",
-        "title": "SLA Performance",
-        "text": "1,157 of 4,726 resolved incidents breached illustrative targets (24.48%). P1 and P2 had the highest rates at 40.00% and 38.84%."
+        "icon": "clipboard",
+        "title": "54 Records Missing Assignment Group",
+        "text": "Missing assignment information limited visibility of which team was responsible for these incidents and highlighted a data-quality improvement opportunity."
       },
       {
-        "icon": "Scale",
-        "title": "Categories & Teams",
-        "text": "Security had the highest category breach rate (34.77%) and Software/Application the most breaches (340). Security Operations reached 45.88% on only 85 resolved cases."
+        "icon": "clock",
+        "title": "24.48% SLA Breach Rate",
+        "text": "1,157 of 4,726 resolved incidents exceeded the illustrative project SLA targets. These targets were used for analysis and were not verified as Nexora Group’s actual SLA policy."
       },
       {
-        "icon": "Database",
-        "title": "Data Quality",
-        "text": "54 records had no Assignment Group, and incident age, status history and reassignment reasons were unavailable, limiting root-cause conclusions."
+        "icon": "repeat",
+        "title": "Reassignment Pattern for Further Investigation",
+        "text": "2,411 incidents had at least one reassignment. This was treated as a pattern worth investigating, not proof that reassignment caused delays."
       },
       {
-        "icon": "Users",
-        "title": "Solution Options",
-        "text": "Three options were scored on seven weighted criteria: Option B 73/100, Option A (reporting only) 61 and Option C (ITSM replacement) 59."
+        "icon": "chart",
+        "title": "Power BI Reporting Prototype",
+        "text": "Created a single-page prototype concept with KPI cards, incident charts, slicers and an unresolved-incident detail table to support incident monitoring and analysis."
       },
       {
-        "icon": "Lightbulb",
-        "title": "Recommendations",
-        "text": "Progress Option B, combining data-quality controls, ownership and reassignment recording, SLA monitoring and a Power BI dashboard, subject to stakeholder validation and feasibility checks."
+        "icon": "scale",
+        "title": "Solution Options Evaluation",
+        "text": "Compared three solution options against seven weighted criteria. Option B, combining process controls, data-quality improvements and reporting, achieved a provisional score of 73/100, compared with 61/100 for Option A and 59/100 for Option C."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Provisional Recommendation",
+        "text": "Recommended Option B for further stakeholder review and feasibility assessment. The score is based on the project’s evaluation model and does not represent formal business approval."
       }
     ]
   },
   "validation": {
     "images": [
       {
-        "src": "/projects/nexora-itsm/grid1.jpeg",
-        "alt": "Requirements validation and prototype checks"
+        "src": "/projects/nexora-incident-management/grid1.webp",
+        "alt": "Requirements validation plan"
       },
       {
-        "src": "/projects/nexora-itsm/grid2.jpeg",
-        "alt": "Proposed user acceptance testing plan"
+        "src": "/projects/nexora-incident-management/grid2.webp",
+        "alt": "Proposed user acceptance test scenarios"
       },
       {
-        "src": "/projects/nexora-itsm/grid3.jpeg",
-        "alt": "Test scenarios and acceptance criteria"
+        "src": "/projects/nexora-incident-management/grid3.webp",
+        "alt": "Proposed user acceptance test scenarios"
       },
       {
-        "src": "/projects/nexora-itsm/Floating Laptop.png",
-        "alt": "Performance monitoring and continuous improvement"
+        "src": "/projects/nexora-incident-management/Floating Laptop.webp",
+        "alt": "Proposed user acceptance test scenarios"
       }
     ],
     "points": [
       {
-        "title": "Requirements Validation",
-        "text": "Business, functional and non-functional requirements were reviewed for clarity and testability, with prototype checks mapped to baseline figures."
+        "title": "Requirements Validation Plan",
+        "text": "Prepared a proposed review approach for the business requirements, functional requirements, non-functional requirements and requirements traceability matrix."
       },
       {
-        "title": "UAT Plan",
-        "text": "A proposed UAT approach defined participants, entry and exit criteria, and 12 test cases with Pass, Fail, Blocked and Not Tested statuses."
+        "title": "Prototype Review",
+        "text": "Outlined how stakeholders could review the proposed Power BI prototype, confirm whether the dashboard meets their needs and identify required changes."
       },
       {
-        "title": "Baseline Measures",
-        "text": "Baselines set: 274 unresolved, 98.92% assignment completeness, 24.48% SLA breach rate, 34.81h mean and 25.01h median resolution time."
+        "title": "User Acceptance Testing",
+        "text": "Developed a proposed UAT approach with 12 test scenarios, acceptance criteria, entry and exit criteria, and a plan for recording test outcomes."
       },
       {
-        "title": "Stakeholder Review",
-        "text": "A review and approval plan separated requirements approval, prototype acceptance and production release, with eight open decisions assigned to proposed owners."
+        "title": "KPI Monitoring",
+        "text": "Proposed monitoring unresolved incidents, SLA breach rate, assignment-group completeness and reassignment patterns to help assess future performance."
       },
       {
-        "title": "Monitoring & Improvement",
-        "text": "Proposed KPI monitoring, daily to quarterly review cycles and a change-control process would support continuous improvement."
+        "title": "Continuous Improvement",
+        "text": "Recommended reviewing performance trends and stakeholder feedback regularly, investigating exceptions and updating the process or reporting where evidence supports a change."
       },
       {
-        "title": "Scope Boundaries",
-        "text": "Not completed: no real stakeholder engagement, UAT, formal approval, deployment or measured benefits. SLA targets remain illustrative and the prototype is not connected to a live ITSM system."
+        "title": "Project Limitations",
+        "text": "This was a simulated project using synthetic data. Requirements validation, stakeholder approval, UAT, production deployment and benefit measurement were not conducted in a real organisation. The dashboard is a prototype concept, not a live or production-tested system."
       }
     ]
   }

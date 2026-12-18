@@ -5,7 +5,7 @@
     "description": "Analysed 99,224 customer reviews alongside order, delivery, product and seller data to identify patterns behind low satisfaction on the Olist marketplace.",
     "tools": ["Power BI", "Power Query"],
     "image": {
-      "src": "/projects/olist-ecommerce/cover.png",
+      "src": "/projects/olist-ecommerce/cover.webp",
       "alt": "Olist customer satisfaction Power BI dashboard"
     },
     "imagePosition": "right center",
@@ -19,7 +19,7 @@
       "Outcome: a defined business problem, objectives, scope and analytical questions."
     ],
     "image": {
-      "src": "/projects/olist-ecommerce/assesment.png",
+      "src": "/projects/olist-ecommerce/assesment.webp",
       "alt": "Business problem and project scope for the Olist analysis"
     }
   },
@@ -28,7 +28,7 @@
     "panelTitle": "who we aligned with",
     "panelTagline": "Stakeholders were identified through business-context analysis. No interviews or workshops were conducted, as this was an independent portfolio project.",
     "image": {
-      "src": "/projects/olist-ecommerce/stakeholders.jpg",
+      "src": "/projects/olist-ecommerce/stakeholders.webp",
       "alt": "Power-interest matrix of Olist stakeholders"
     },
     "points": [
@@ -45,7 +45,7 @@
     "tagline": "From examining the available data and its gaps to translating requirements into analytical comparisons and a dashboard.",
     "old": {
       "image": {
-        "src": "/projects/olist-ecommerce/csv.png",
+        "src": "/projects/olist-ecommerce/csv.webp",
         "alt": "Olist datasets examined during data analysis and gap assessment"
       },
       "heading": "Data Analysis & Gap Analysis",
@@ -60,7 +60,7 @@
     },
     "new": {
       "image": {
-        "src": "/projects/olist-ecommerce/Analytics Dashboard.png",
+        "src": "/projects/olist-ecommerce/Analytics Dashboard.webp",
         "alt": "Power BI customer satisfaction dashboard built during solution design"
       },
       "heading": "Requirements Analysis & Solution Design",
@@ -80,7 +80,7 @@
   },
   "evaluation": {
     "image": {
-      "src": "/projects/olist-ecommerce/Floating Laptop.png",
+      "src": "/projects/olist-ecommerce/Floating Laptop.webp",
       "alt": "Solution evaluation and business recommendations"
     },
     "imageStyle": "free",
@@ -120,19 +120,19 @@
   "validation": {
     "images": [
       {
-        "src": "/projects/olist-ecommerce/grid1.jpeg",
+        "src": "/projects/olist-ecommerce/grid1.webp",
         "alt": "Solution requirements validation"
       },
       {
-        "src": "/projects/olist-ecommerce/grid2.jpeg",
+        "src": "/projects/olist-ecommerce/grid2.webp",
         "alt": "User acceptance testing results"
       },
       {
-        "src": "/projects/olist-ecommerce/grid3.jpeg",
+        "src": "/projects/olist-ecommerce/grid3.webp",
         "alt": "Requirements verification and acceptance criteria"
       },
       {
-        "src": "/projects/olist-ecommerce/grid4.jpeg",
+        "src": "/projects/olist-ecommerce/grid4.webp",
         "alt": "Implementation handover and KPI monitoring"
       }
     ],

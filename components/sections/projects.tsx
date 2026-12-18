@@ -46,27 +46,28 @@ const PROJECTS: Project[] = [
     github:"https://github.com/rizwanshaji/Olist-Analysis"
   },
 {
-  id: "nexora-itsm",
-  title: "IT Incident Management Analysis & Reporting Solution Design",
-  category: "IT Service Management",
-  client: "Nexora Group (Simulated Case Study)",
+  id: "nexora-incident-management",
+  title: "IT INCIDENT MANAGEMENT ANALYSIS & SOLUTION DESIGN",
+  category: "Operations & BI",
+  client: "NEXORA GROUP",
+
   impactMetrics: {
-    primary: "5,000",
-    primaryLabel: "Incident Records Analysed",
+    primary: "274",
+    primaryLabel: "Unresolved Incidents",
     secondary: "24.48%",
-    secondaryLabel: "Baseline SLA Breach Rate",
+    secondaryLabel: "SLA Breach Rate",
   },
   summary:
-    "Nexora Group lacked clear visibility of unresolved incidents, ownership and SLA performance in its IT incident management. Analysis of 5,000 synthetic records found 274 unresolved incidents, 54 missing assignment groups and a 24.48% SLA breach rate among resolved incidents, showing where problems cluster but not why. I recommended Option B, combining process controls, data-quality improvements and a Power BI dashboard (73/100), subject to stakeholder validation and feasibility checks.",
+    "Nexora Group lacked clear visibility of unresolved incidents, ownership and SLA performance in its IT incident management. Analysis of 5,000 synthetic records found 274 unresolved incidents, 54 missing assignment groups and a 24.48% SLA breach rate among resolved incidents, showing where problems cluster but not why. I recommended Option B, combining process controls, data-quality improvements and a Power BI dashboard (provisional weighted score: 73/100), subject to stakeholder validation and feasibility checks.",
   deliverables: [
     "BRD, FRD & Requirements Traceability Matrix",
-    "AS-IS / TO-BE process models and dashboard wireframe",
-    "Power BI prototype with KPI cards, SLA charts and incident detail view",
-    "Weighted solution options evaluation, UAT plan and test scenarios",
+    "AS-IS / TO-BE Process Models, Gap Analysis & Dashboard Wireframe",
+    "Power BI Prototype with KPI Cards, SLA Charts & Incident Detail View",
+    "Weighted Solution Options Evaluation, UAT Plan & Test Scenarios",
   ],
-  techStack: ["Power BI", "Microsoft Excel", "Draw.io", "PivotTables"],
-  github: "",
-},
+  techStack: ["Power BI", "Power Query", "Excel", "Draw.io"],
+  github:""
+}
 ];
 
 export function ProjectsSection() {

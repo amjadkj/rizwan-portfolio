@@ -75,7 +75,7 @@ export function ProcessSection() {
             </p> */}
             <div className="relative mt-6 w-full aspect-[4/3] max-w-[480px]">
               <Image
-                src="/images/riz-process.png"
+                src="/images/riz-process.webp"
                 alt="Process illustration"
                 fill
                 sizes="(min-width: 768px) 40vw, 90vw"

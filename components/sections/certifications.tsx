@@ -24,7 +24,7 @@ const CERTS: Certification[] = [
     badgeCode: "Microsoft 365",
     skills: ["Microsoft Excel"],
     status: "Active & Verified",
-    image: "/images/certification/cert-1.jpg",
+    image: "/images/certification/cert-1.webp",
   },
   {
     name: "Business Analysis & Process Management",
@@ -34,7 +34,7 @@ const CERTS: Certification[] = [
     badgeCode: "Coursera",
     skills: ["Business Analyst", "Process Management"],
     status: "Active & Verified",
-    image: "/images/certification/cert-2.png",
+    image: "/images/certification/cert-2.webp",
   },
   {
     name: "Managing the Company of the Future",
@@ -44,7 +44,7 @@ const CERTS: Certification[] = [
     badgeCode: "University of London",
     skills: ["Business Management", "Strategy"],
     status: "Active & Verified",
-    image: "/images/certification/cert-3.png",
+    image: "/images/certification/cert-3.webp",
   },
   {
     name: "Introduction to SQL",
@@ -54,7 +54,7 @@ const CERTS: Certification[] = [
     badgeCode: "SQL Certified",
     skills: ["SQL", "Database Management", "Data Analytics"],
     status: "Active & Verified",
-    image: "/images/certification/cert-4.png",
+    image: "/images/certification/cert-4.webp",
   },
   {
     name: "Organizational Behavior: How to Manage People",
@@ -64,7 +64,7 @@ const CERTS: Certification[] = [
     badgeCode: "IESE Business School",
     skills: ["Motivation", "Leadership", "Team Management"],
     status: "Active & Verified",
-    image: "/images/certification/cert-5.png",
+    image: "/images/certification/cert-5.webp",
   },
   {
     name: "Get started with Jira",
@@ -74,7 +74,7 @@ const CERTS: Certification[] = [
     badgeCode: "Jira",
     skills: ["Backlog Prioritization", "Agile User Stories", "Sprint Planning"],
     status: "Active & Verified",
-    image: "/images/certification/cert-6.png",
+    image: "/images/certification/cert-6.webp",
   },
   {
     name: "What is Generate AI",
@@ -84,7 +84,7 @@ const CERTS: Certification[] = [
     badgeCode: "LinkedIn Learning",
     skills: ["Gen AI", "Machine Learning", "Deep Learning"],
     status: "Active & Verified",
-    image: "/images/certification/cert-7.jpg",
+    image: "/images/certification/cert-7.webp",
   },
   {
     name: "Excel:Managing and Analyzing Data",
@@ -94,7 +94,7 @@ const CERTS: Certification[] = [
     badgeCode: "Microsoft Associate",
     skills: ["Excel", "Managing Data", "Analyzing Data"],
     status: "Active & Verified",
-    image: "/images/certification/cert-8.jpg",
+    image: "/images/certification/cert-8.webp",
   },
   {
     name: "Nano Tips for Using ChatGPT",
@@ -104,7 +104,7 @@ const CERTS: Certification[] = [
     badgeCode: "LinkedIn Learning",
     skills: ["ChatGPT", "Prompt Engineering", "Generative AI"],
     status: "Active & Verified",
-    image: "/images/certification/cert-9.jpg",
+    image: "/images/certification/cert-9.webp",
   },
   {
     name: "Root Cause Analysis",
@@ -114,7 +114,7 @@ const CERTS: Certification[] = [
     badgeCode: "LinkedIn Learning",
     skills: ["Root Cause Analysis", "Problem Solving", "Critical Thinking"],
     status: "Active & Verified",
-    image: "/images/certification/cert-10.jpg",
+    image: "/images/certification/cert-10.webp",
   },
   {
     name: "Learning Microsoft 365 Copilot",
@@ -124,7 +124,7 @@ const CERTS: Certification[] = [
     badgeCode: "LinkedIn Learning",
     skills: ["Microsoft 365", "Copilot", "Generative AI"],
     status: "Active & Verified",
-    image: "/images/certification/cert-11.jpg",
+    image: "/images/certification/cert-11.webp",
   },
   {
     name: "Streamlining Your Work with Microsoft Copilot",
@@ -134,7 +134,7 @@ const CERTS: Certification[] = [
     badgeCode: "LinkedIn Learning",
     skills: ["Microsoft 365", "Copilot", "Generative AI"],
     status: "Active & Verified",
-    image: "/images/certification/cert-12.jpg",
+    image: "/images/certification/cert-12.webp",
   },
 ];
 
